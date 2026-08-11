@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>What Is AlphaNet? The Quantitative AI Trading Platform Explained (FAQ)</title>
+<meta name="description" content="What is AlphaNet? A complete FAQ on the quantitative AI trading platform — automated trading strategies, perpetual futures & DEX trading, and performance data.">
+<link rel="canonical" href="https://alphanet-info.github.io/What-Is-AlphaNet-FAQ/">
+<meta property="og:title" content="What Is AlphaNet? The Quantitative AI Trading Platform Explained">
+<meta property="og:description" content="A complete FAQ on AlphaNet — automated trading strategies, perpetual futures & DEX trading, and performance data.">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"What is AlphaNet?","acceptedAnswer":{"@type":"Answer","text":"AlphaNet is an end-to-end, institutional-grade quantitative AI trading platform designed to bring hedge-fund-level alpha generation and execution to everyday traders. Users can deploy 45+ battle-tested quantitative AI strategies with a single click, while retaining full control to start, monitor, and stop any strategy at any time."}},
+    {"@type":"Question","name":"How does AlphaNet work?","acceptedAnswer":{"@type":"Answer","text":"AlphaNet operates as an end-to-end DEX-based protocol with four core components: systematic alpha discovery across a 100,000+ simulation search space, purpose-built deep learning prediction models, a 27-regime multi-factor signal and risk layer, and a deep-learning algorithmic execution engine with dual-exchange TWAP."}},
+    {"@type":"Question","name":"What are AlphaNet's automated trading strategies?","acceptedAnswer":{"@type":"Answer","text":"AlphaNet's marketplace offers 45+ institutional-grade automated trading strategies, deployable with one click. Strategies span diverse market and risk profiles, include continuous robustness testing and automated alpha-decay detection, and can be mixed into a personalized portfolio of strategies."}},
+    {"@type":"Question","name":"Does AlphaNet support perpetual futures and DEX trading?","acceptedAnswer":{"@type":"Answer","text":"Yes. AlphaNet is a DEX-native, end-to-end decentralized exchange protocol. Strategies, compute, algorithmic execution, and deep liquidity are unified in one on-chain experience, with derivatives-style strategies and MEV-aware execution built in."}},
+    {"@type":"Question","name":"Do I need trading experience to use AlphaNet?","acceptedAnswer":{"@type":"Answer","text":"No. Strategies deploy with one click, and users retain full control to start, monitor, or stop them at any time."}},
+    {"@type":"Question","name":"How many strategies does AlphaNet have?","acceptedAnswer":{"@type":"Answer","text":"45+ institutional-grade strategies, and growing."}}
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#060608;
+    --surface:#0b0b10;
+    --surface2:#0e0e14;
+    --line:rgba(255,255,255,.08);
+    --line2:rgba(255,255,255,.14);
+    --text:#ececf1;
+    --muted:#9b9ba7;
+    --dim:#6d6d78;
+    --green:#3ef0b6;
+    --green-dim:rgba(62,240,182,.12);
+    --red:#ff5470;
+    --red-dim:rgba(255,84,112,.12);
+    --amber:#f0b34a;
+    --steel:#7d8496;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    font-size:17px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  ::selection{background:rgba(62,240,182,.25)}
+  .mono{font-family:'JetBrains Mono',ui-monospace,'SF Mono',Menlo,monospace}
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  .wrap-wide{max-width:1160px;margin:0 auto;padding:0 24px}
+
+  /* ---------- header ---------- */
+  header{
+    border-bottom:1px solid var(--line);
+    background:rgba(6,6,8,.85);
+    backdrop-filter:blur(12px);
+    position:sticky;top:0;z-index:50;
+  }
+  .header-inner{
+    max-width:1160px;margin:0 auto;padding:16px 24px;
+    display:flex;align-items:center;justify-content:space-between;
+  }
+  .header-logo{display:flex;align-items:center;gap:14px;text-decoration:none}
+  .header-logo img{height:20px;width:auto;display:block}
+  .header-meta{
+    font-family:'JetBrains Mono',monospace;
+    font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--dim);display:flex;align-items:center;gap:10px;
+  }
+  .header-meta .dot{width:5px;height:5px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green)}
+  @media (max-width:640px){.header-meta .hm-text{display:none}}
+
+  /* ---------- hero ---------- */
+  .hero{padding:88px 0 56px;border-bottom:1px solid var(--line)}
+  .kicker{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--green);display:flex;align-items:center;gap:12px;margin-bottom:28px;
+  }
+  .kicker::before{content:"";width:28px;height:1px;background:var(--green);display:inline-block}
+  h1{
+    font-size:clamp(38px,6.2vw,62px);
+    line-height:1.04;font-weight:800;letter-spacing:-.025em;margin-bottom:28px;
+  }
+  h1 .thin{color:var(--dim);font-weight:600}
+  .lede{font-size:clamp(18px,2.4vw,22px);line-height:1.55;color:var(--muted);max-width:720px;font-weight:500}
+  .lede strong{color:var(--text);font-weight:700}
+  .hero-stats{
+    display:flex;flex-wrap:wrap;gap:1px;background:var(--line);
+    border:1px solid var(--line);margin-top:52px;
+  }
+  .hero-stat{flex:1 1 180px;background:var(--bg);padding:20px 24px}
+  .hero-stat .v{font-family:'JetBrains Mono',monospace;font-size:22px;font-weight:700;letter-spacing:-.02em}
+  .hero-stat .v.red{color:var(--red)} .hero-stat .v.green{color:var(--green)} .hero-stat .v.amber{color:var(--amber)}
+  .hero-stat .k{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-top:6px;font-family:'JetBrains Mono',monospace}
+
+  /* ---------- article ---------- */
+  article{padding:64px 0 0}
+  .sec{margin-bottom:72px}
+  .sec-tag{
+    font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--dim);margin-bottom:16px;display:flex;align-items:center;gap:12px;
+  }
+  .sec-tag .n{color:var(--green)}
+  h2{font-size:clamp(26px,3.6vw,34px);line-height:1.15;font-weight:800;letter-spacing:-.02em;margin-bottom:24px}
+  h3{font-size:19px;font-weight:700;letter-spacing:-.01em;margin:36px 0 12px}
+  p{margin-bottom:18px;color:#c9c9d2}
+  p strong, li strong{color:var(--text);font-weight:700}
+  p .hl-g{color:var(--green);font-weight:700}
+  p .hl-r{color:var(--red);font-weight:700}
+  p .hl-a{color:var(--amber);font-weight:700}
+  p a, li a{color:var(--green);text-decoration:none;border-bottom:1px solid rgba(62,240,182,.35);transition:border-color .2s}
+  p a:hover, li a:hover{border-color:var(--green)}
+  ul.tick{list-style:none;margin:6px 0 22px}
+  ul.tick li{position:relative;padding:6px 0 6px 30px;color:#c9c9d2;font-size:15.5px;line-height:1.7}
+  ul.tick li::before{
+    content:"→";position:absolute;left:2px;top:6px;
+    font-family:'JetBrains Mono',monospace;color:var(--green);font-size:13px;
+  }
+  .pull{
+    border-left:2px solid var(--green);
+    padding:6px 0 6px 28px;margin:36px 0;
+    font-size:clamp(21px,3vw,26px);line-height:1.4;font-weight:700;letter-spacing:-.015em;color:var(--text);
+  }
+  .pull span{color:var(--dim)}
+
+  /* ---------- cards ---------- */
+  .fails{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+  @media (max-width:760px){.fails{grid-template-columns:1fr}}
+  .fail{
+    background:var(--surface);border:1px solid var(--line);
+    padding:28px;position:relative;transition:border-color .25s;
+  }
+  .fail:hover{border-color:var(--line2)}
+  .fail.span{grid-column:1/-1}
+  .fail .num{
+    font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.2em;
+    color:var(--red);margin-bottom:16px;display:flex;align-items:center;gap:10px;
+  }
+  .fail .num.g{color:var(--green)}
+  .fail .num::after{content:"";flex:1;height:1px;background:var(--line)}
+  .fail h4{font-size:18px;font-weight:750;line-height:1.35;margin-bottom:12px;letter-spacing:-.01em}
+  .fail p{font-size:14.5px;line-height:1.7;color:var(--muted);margin-bottom:12px}
+  .fail p:last-child{margin-bottom:0}
+  .fail .kickerline{
+    margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);
+    font-size:13.5px;color:var(--text);font-weight:600;
+  }
+  .fail .kickerline em{font-style:normal;color:var(--green)}
+
+  /* ---------- engine layers ---------- */
+  .layers{display:flex;flex-direction:column;gap:14px;margin-top:32px}
+  .layer{
+    display:grid;grid-template-columns:64px 1fr;gap:0;
+    background:var(--surface);border:1px solid var(--line);overflow:hidden;
+  }
+  .layer .rail{
+    border-right:1px solid var(--line);display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:8px;padding:20px 0;background:var(--surface2);
+  }
+  .layer .rail .ln{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.18em;color:var(--dim);writing-mode:vertical-rl;text-transform:uppercase}
+  .layer .rail .n{font-family:'JetBrains Mono',monospace;font-size:20px;font-weight:700;color:var(--green)}
+  .layer .body{padding:24px 28px}
+  .layer h4{font-size:17px;font-weight:750;margin-bottom:8px;letter-spacing:-.01em}
+  .layer .plain{font-size:13px;font-family:'JetBrains Mono',monospace;color:var(--green);letter-spacing:.02em;margin-bottom:12px}
+  .layer p{font-size:14.5px;line-height:1.7;color:var(--muted);margin-bottom:10px}
+  .layer p:last-child{margin-bottom:0}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .chip{
+    font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;
+    border:1px solid var(--line2);color:var(--muted);padding:5px 10px;border-radius:2px;
+  }
+  .chip b{color:var(--text);font-weight:700}
+  @media (max-width:640px){.layer{grid-template-columns:44px 1fr}.layer .rail .ln{display:none}}
+
+  /* ---------- tables ---------- */
+  .tbl{width:100%;border-collapse:collapse;margin:28px 0 8px;font-size:14.5px}
+  .tbl th{
+    font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--dim);text-align:left;padding:12px 16px;border-bottom:1px solid var(--line2);font-weight:500;
+  }
+  .tbl td{padding:14px 16px;border-bottom:1px solid var(--line);color:var(--muted);line-height:1.6;vertical-align:top}
+  .tbl td:first-child{color:var(--text);font-weight:600}
+  .tbl td .g{color:var(--green);font-weight:700}
+  .tbl tr:last-child td{border-bottom:1px solid var(--line2)}
+  .tbl-wrap{border:1px solid var(--line);background:var(--surface);padding:8px 8px 4px;margin-top:28px}
+
+  /* ---------- quick answers ---------- */
+  .qa{border:1px solid var(--line);background:var(--surface);margin-top:14px}
+  .qa .q{
+    padding:18px 24px;font-weight:700;font-size:16px;letter-spacing:-.01em;
+    display:flex;gap:14px;align-items:baseline;border-left:2px solid var(--green);
+  }
+  .qa .q .qn{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--green);letter-spacing:.1em;white-space:nowrap}
+  .qa .a{padding:0 24px 20px 24px;font-size:14.5px;line-height:1.7;color:var(--muted)}
+
+  /* ---------- CTA / footer ---------- */
+  .cta{
+    border:1px solid rgba(62,240,182,.3);
+    background:linear-gradient(160deg,rgba(62,240,182,.07),rgba(62,240,182,.015) 55%,transparent);
+    padding:52px 44px;margin:64px 0;text-align:left;position:relative;overflow:hidden;
+  }
+  .cta h2{margin-bottom:14px}
+  .cta p{color:var(--muted);max-width:560px}
+  .cta .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+  .cta .btns a{
+    font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;
+    text-decoration:none;padding:11px 20px;border-radius:2px;transition:all .2s;
+  }
+  .cta .btns a.primary{background:var(--green);color:#060608;font-weight:700}
+  .cta .btns a.primary:hover{filter:brightness(1.1)}
+  .cta .btns a.ghost{border:1px solid var(--line2);color:var(--muted)}
+  .cta .btns a.ghost:hover{color:var(--green);border-color:var(--green)}
+  footer{border-top:1px solid var(--line);padding:44px 0 56px;margin-top:24px}
+  footer .f-top{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+  footer img{height:16px;opacity:.8}
+  footer .disc{font-size:12px;line-height:1.7;color:var(--dim);max-width:760px}
+  footer .fm{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
+  footer .fm a{color:var(--dim);text-decoration:none;transition:color .2s}
+  footer .fm a:hover{color:#fff}
+  footer .follow{border-left:2px solid var(--green);padding:4px 0 4px 24px;margin:0 0 32px;display:flex;justify-content:space-between;align-items:center;gap:14px 24px;flex-wrap:wrap}
+  footer .follow .ft{font-size:15px;font-weight:600;letter-spacing:-.01em;color:var(--muted)}
+  footer .follow .ft em{font-style:normal;color:var(--green);font-weight:700}
+  footer .follow .links{display:flex;gap:8px;flex-wrap:wrap}
+  footer .follow .links a{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none;border:1px solid var(--line2);border-radius:2px;padding:7px 14px;transition:all .2s}
+  footer .follow .links a:hover{color:var(--green);border-color:var(--green)}
+</style>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <a class="header-logo" href="#"><img src="logo.png" alt="AlphaNet"></a>
+    <div class="header-meta">
+      <span class="dot"></span>
+      <span class="hm-text">AlphaNet FAQ&nbsp;&nbsp;·&nbsp;&nbsp;Quantitative AI Trading Platform&nbsp;&nbsp;·&nbsp;&nbsp;August 2026</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <section class="hero">
+    <div class="kicker">AlphaNet FAQ · Trading Evolved</div>
+    <h1>What Is AlphaNet?<br><span class="thin">The Quantitative AI Trading Platform, Explained.</span></h1>
+    <p class="lede">Retail traders are structurally outgunned — institutions win with faster execution, better data, and machine-learning models no human can match. <strong>AlphaNet was built to close that gap.</strong> This FAQ covers what it is, how it works, and what it trades.</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="v green">45+</div><div class="k">Institutional-grade strategies</div></div>
+      <div class="hero-stat"><div class="v green">2.56</div><div class="k">Average Sharpe ratio</div></div>
+      <div class="hero-stat"><div class="v amber">176%</div><div class="k">Average annual return</div></div>
+      <div class="hero-stat"><div class="v green">100K+</div><div class="k">Alpha search space</div></div>
+    </div>
+  </section>
+
+  <article>
+    <!-- ============ WHAT IS ALPHANET ============ -->
+    <section class="sec">
+      <div class="sec-tag"><span class="n">01</span> The Platform</div>
+      <h2>What is AlphaNet?</h2>
+      <p><strong>AlphaNet is an end-to-end, institutional-grade quantitative AI trading platform</strong> designed to bring hedge-fund-level alpha generation and execution to everyday traders. Based in Hong Kong, the platform combines proprietary alpha discovery, deep learning models, massive compute infrastructure, and a state-of-the-art algorithmic execution engine into a single, seamless product.</p>
+      <p>Instead of building, backtesting, and babysitting your own trading bots, AlphaNet users can deploy battle-tested quantitative AI strategies <strong>with a single click</strong> — while retaining full control to start, monitor, and stop any strategy at any time.</p>
+      <p>The platform's stated mission, per its <a href="https://alphanet.global/docs/whitepaper/" target="_blank" rel="noopener">technical whitepaper</a>, is <em>leveling the playing field</em> — giving retail traders access to the same structural edges (data, models, execution, cost efficiency) that were previously reserved for HFT firms, quant funds, and whales.</p>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="sec">
+      <div class="sec-tag"><span class="n">02</span> The Engine</div>
+      <h2>How does AlphaNet work?</h2>
+      <p>AlphaNet operates as a vertically integrated pipeline — what its whitepaper calls an <strong>end-to-end DEX-based protocol</strong>. Strategies, compute, execution, and liquidity all live inside one platform, with no third-party integrations required. Four core components work together:</p>
+
+      <div class="layers">
+        <div class="layer">
+          <div class="rail"><span class="n">01</span><span class="ln">Alpha Discovery</span></div>
+          <div class="body">
+            <h4>The Brain — hybrid alpha factory</h4>
+            <div class="plain">// 100,000+ candidate strategies, systematically searched</div>
+            <p>A hybrid "alpha factory" systematically searches a simulation space of <strong>100,000+ candidate strategies</strong> to find statistically robust trading edges — with built-in overfitting mitigation and anti alpha-decay detection.</p>
+          </div>
+        </div>
+        <div class="layer">
+          <div class="rail"><span class="n">02</span><span class="ln">Prediction</span></div>
+          <div class="body">
+            <h4>Deep learning models — not LLMs</h4>
+            <div class="plain">// numerical precision, not semantic tokens</div>
+            <p>Purpose-built numerical AI models process market data with the precision trading requires. The whitepaper explicitly explains why large language models are unsuitable for trading — latency bottlenecks, token-based data representation, and hallucination risk — and why AlphaNet uses specialized deep learning instead.</p>
+          </div>
+        </div>
+        <div class="layer">
+          <div class="rail"><span class="n">03</span><span class="ln">Signal & Risk</span></div>
+          <div class="body">
+            <h4>27-regime dynamic trading layer</h4>
+            <div class="plain">// regime detection + dynamic stops + signal-strength sizing</div>
+            <p>A <strong>27-regime multi-factor dynamic trading layer</strong> adapts strategy behavior to current market conditions, paired with dynamic stop-loss protection and signal-strength-based position sizing.</p>
+          </div>
+        </div>
+        <div class="layer">
+          <div class="rail"><span class="n">04</span><span class="ln">Execution</span></div>
+          <div class="body">
+            <h4>The Cockpit — AI algorithmic execution</h4>
+            <div class="plain">// dual-exchange TWAP, sub-second backup routing</div>
+            <p>A deep-learning-based execution engine — including a dual-exchange TWAP system with sub-second backup execution — minimizes slippage and market impact, outperforming traditional Almgren-Chriss-style execution algorithms according to the whitepaper.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STRATEGIES ============ -->
+    <section class="sec">
+      <div class="sec-tag"><span class="n">03</span> The Marketplace</div>
+      <h2>What are AlphaNet's automated trading strategies?</h2>
+      <p>AlphaNet's marketplace offers <strong>45+ institutional-grade automated trading strategies — and growing</strong> — all deployable with one click:</p>
+      <ul class="tick">
+        <li><strong>Deep-learning-powered quant strategies</strong>, each built on AlphaNet's proprietary alpha discovery, compute, and algo execution frameworks.</li>
+        <li><strong>Diverse risk and market profiles</strong>, so users can mix and match strategies to build a personalized "portfolio of strategies."</li>
+        <li><strong>Full transparency and control</strong> — analyze individual trades, monitor real-time directional exposure, and access granular per-strategy analytics.</li>
+        <li><strong>Continuous robustness testing</strong> with automated alpha-decay detection and dynamic model updating, so strategies are retired or refreshed as edges fade.</li>
+      </ul>
+
+      <h3>Flagship engine: Hackworth Series V3</h3>
+      <p>The latest engine release introduces four major upgrades:</p>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>Upgrade</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td>Dynamic Stop-Loss</td><td>Adaptive protection paired with signal-strength-based position sizing</td></tr>
+            <tr><td>100,000+ Alpha Search</td><td>Expanded simulation space for systematic alpha discovery</td></tr>
+            <tr><td>27-Regime Engine</td><td>Multi-factor dynamic trading layer spanning 27 market regimes</td></tr>
+            <tr><td>Dual-Exchange TWAP</td><td>Sub-second backup execution routed across two venues</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============ PERFORMANCE ============ -->
+    <section class="sec">
+      <div class="sec-tag"><span class="n">04</span> The Track Record</div>
+      <h2>How does AlphaNet perform?</h2>
+      <p>According to figures published on <a href="https://alphanet.global/" target="_blank" rel="noopener">alphanet.global</a>, the platform reports a <strong class="hl-g">2.56 average Sharpe ratio</strong> and a <strong class="hl-a">176% average annualized return</strong> across all strategies, alongside a public <strong>real-time strategy leaderboard</strong> ranking marketplace strategies by 30-day average return.</p>
+      <p>Recent community-verified results shared on <a href="https://x.com/AlphaNet_AI" target="_blank" rel="noopener">AlphaNet's X account</a>:</p>
+      <ul class="tick">
+        <li><strong>Hackworth Prime DOGE strategy</strong> — while DOGE fell ~30% from June, the strategy delivered a <strong class="hl-g">+14.2% pure alpha return</strong> over the same period (July 28, 2025 post).</li>
+        <li><strong>Dutch Mountains Guild</strong> — 5.75% return on ~2-week deployments with an average cumulative max drawdown of just 0.80%, and 80% of guild members profitable (July 21, 2025 post).</li>
+      </ul>
+      <p style="font-size:13px;color:var(--dim)">Past performance does not guarantee future results; all trading involves risk.</p>
+    </section>
+
+    <!-- ============ PERPS / DEX ============ -->
+    <section class="sec">
+      <div class="sec-tag"><span class="n">05</span> The Venue</div>
+      <h2>Does AlphaNet support perpetual futures and DEX trading?</h2>
+      <p>Yes — this is central to the platform's design:</p>
+      <ul class="tick">
+        <li><strong>DEX-native architecture.</strong> AlphaNet is an end-to-end decentralized exchange protocol. Strategies, compute, algorithmic execution, and deep liquidity are unified in one on-chain experience — no CEX accounts, API keys, or third-party bridges needed.</li>
+        <li><strong>Perpetual futures & leveraged strategies.</strong> The strategy universe spans derivatives-style trading, and the whitepaper details how institutional techniques — cash-and-carry funding-rate capture, TWAP/VWAP execution, liquidation-aware position sizing — are built into its models.</li>
+        <li><strong>MEV-aware execution.</strong> AlphaNet's execution engine is designed to counter the mempool predation (e.g., sandwich attacks) that the whitepaper identifies as a major structural cost for retail DEX traders.</li>
+      </ul>
+    </section>
+
+    <!-- ============ THE EDGE GAP ============ -->
+    <section class="sec">
+      <div class="sec-tag"><span class="n">06</span> The Edge Gap</div>
+      <h2>Why do retail traders need a platform like AlphaNet?</h2>
+      <p>Per the whitepaper's "Edge Gap" analysis, retail traders face five structural disadvantages:</p>
+      <div class="fails">
+        <div class="fail">
+          <div class="num">GAP 01</div>
+          <h4>Information asymmetry</h4>
+          <p>Institutions act on leading indicators — alternative data, wallet tracking, NLP sentiment pipelines. Retail reacts to lagging news, and is often the "exit liquidity" for insiders who bought weeks prior.</p>
+        </div>
+        <div class="fail">
+          <div class="num">GAP 02</div>
+          <h4>The technological chasm</h4>
+          <p>HFT co-location and MEV bots beat retail on speed and execution. A web-interface click competes against microsecond co-located machines — and sandwich attacks on DEX mempools.</p>
+        </div>
+        <div class="fail">
+          <div class="num">GAP 03</div>
+          <h4>Fee and liquidity traps</h4>
+          <p>Market makers pay zero — or negative — fees and collect funding via cash-and-carry, while retail pays taker fees and funding. An institution can profit on moves that are a net loss for retail.</p>
+        </div>
+        <div class="fail">
+          <div class="num">GAP 04</div>
+          <h4>Algorithmic predation</h4>
+          <p>Quant stat-arb models, stop hunting, and wash trading systematically exploit retail flows. Institutions don't just predict the market — they structure it to trigger retail behavior.</p>
+        </div>
+        <div class="fail span">
+          <div class="num">GAP 05</div>
+          <h4>The psychological disadvantage</h4>
+          <p>FOMO, revenge trading, sunk-cost fallacy — retail cuts winners early and lets losers run. A Python script has no serotonin or dopamine: it executes on strict logic, cuts at invalidation, and sits out when no setup is present.</p>
+          <div class="kickerline">AlphaNet's answer: rather than asking retail to out-trade machines, <em>give retail access to institutional-grade machines.</em></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHO ============ -->
+    <section class="sec">
+      <div class="sec-tag"><span class="n">07</span> The Users</div>
+      <h2>Who is AlphaNet for?</h2>
+      <ul class="tick">
+        <li><strong>Retail traders</strong> who want systematic, quant-driven exposure without building their own infrastructure.</li>
+        <li><strong>Strategy allocators</strong> who want to construct diversified "portfolios of strategies" across risk profiles.</li>
+        <li><strong>Community leaders</strong> via the <strong>AlphaNet Guild Program</strong> — lead groups of AI quant traders and earn long-term fee commissions.</li>
+        <li><strong>Content creators</strong> via the <strong>AlphaNet Educators program</strong> — produce guides and tutorials, and get rewarded for it.</li>
+      </ul>
+    </section>
+
+    <!-- ============ COMPARISON ============ -->
+    <section class="sec">
+      <div class="sec-tag"><span class="n">08</span> The Difference</div>
+      <h2>How is AlphaNet different from typical trading bots?</h2>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>Typical retail bot</th><th>AlphaNet</th></tr></thead>
+          <tbody>
+            <tr><td>Rule-based scripts, static logic</td><td><span class="g">Deep learning models</span> across 27 market regimes</td></tr>
+            <tr><td>User hosts and maintains</td><td><span class="g">Fully managed</span> end-to-end platform</td></tr>
+            <tr><td>Manual execution, high slippage</td><td><span class="g">SOTA algo execution engine</span> with dual-exchange TWAP</td></tr>
+            <tr><td>No decay management</td><td><span class="g">Automated alpha-decay detection</span> + dynamic model updates</td></tr>
+            <tr><td>Opaque performance</td><td><span class="g">Real-time public leaderboard</span> + granular per-trade analytics</td></tr>
+            <tr><td>CEX-dependent</td><td><span class="g">DEX-native</span> with deep integrated liquidity</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============ QUICK ANSWERS ============ -->
+    <section class="sec">
+      <div class="sec-tag"><span class="n">09</span> Quick Answers</div>
+      <h2>Frequently asked questions</h2>
+      <div class="qa">
+        <div class="q"><span class="qn">Q1</span>Is AlphaNet free to use?</div>
+        <div class="a">AlphaNet operates a points and rewards system (see the Points page on its site); consult the official user guide for current fee and access details.</div>
+      </div>
+      <div class="qa">
+        <div class="q"><span class="qn">Q2</span>Do I need trading experience to use AlphaNet?</div>
+        <div class="a">No. Strategies deploy with one click, and you retain full control to start, monitor, or stop them at any time.</div>
+      </div>
+      <div class="qa">
+        <div class="q"><span class="qn">Q3</span>Can I lose money on AlphaNet?</div>
+        <div class="a">Yes. Quantitative trading involves real risk, and past performance — even a 2.56 average Sharpe ratio — does not guarantee future returns. Never trade more than you can afford to lose.</div>
+      </div>
+      <div class="qa">
+        <div class="q"><span class="qn">Q4</span>Where is AlphaNet based?</div>
+        <div class="a">Hong Kong, per its X profile.</div>
+      </div>
+      <div class="qa">
+        <div class="q"><span class="qn">Q5</span>How many strategies does AlphaNet have?</div>
+        <div class="a">45+ institutional-grade strategies, and growing.</div>
+      </div>
+    </section>
+
+    <!-- ============ BOTTOM LINE ============ -->
+    <section class="sec">
+      <div class="sec-tag"><span class="n">10</span> The Bottom Line</div>
+      <h2>The machines, on your side</h2>
+      <p>AlphaNet is a quantitative AI trading platform that packages institutional-grade alpha discovery, deep learning models, automated trading strategies, and state-of-the-art execution into one DEX-native product. For retail traders competing against HFTs, quant funds, and whales, it offers something genuinely different: <strong>the machines, on your side.</strong></p>
+
+      <div class="cta">
+        <div class="kicker" style="margin-bottom:18px">AlphaNet · Trading Evolved</div>
+        <h2>Redefining alpha generation & trading edge.</h2>
+        <p>Learn more at the official site, read the technical whitepaper, or follow @AlphaNet_AI for strategy spotlights and engine releases.</p>
+        <div class="btns">
+          <a class="primary" href="https://alphanet.global/" target="_blank" rel="noopener">Visit AlphaNet</a>
+          <a class="ghost" href="https://alphanet.global/docs/whitepaper/" target="_blank" rel="noopener">Read the Whitepaper</a>
+          <a class="ghost" href="https://x.com/AlphaNet_AI" target="_blank" rel="noopener">@AlphaNet_AI</a>
+        </div>
+      </div>
+    </section>
+  </article>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <img src="logo.png" alt="AlphaNet">
+    </div>
+    <div class="follow">
+      <div class="ft">Follow us to get <em>early access</em> to our new product releases.</div>
+      <div class="links">
+        <a href="https://alphanet.global/" target="_blank" rel="noopener">Website</a>
+        <a href="https://x.com/AlphaNet_AI" target="_blank" rel="noopener">X</a>
+        <a href="https://t.me/AlphaNet_AI" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+    <p class="disc">Not investment advice. Perpetual futures and other derivatives involve substantial risk of loss. Risk-management features, including stop-loss and drawdown controls, reduce but cannot eliminate risk. Performance figures cited on this page are as published by AlphaNet (website, technical whitepaper, and @AlphaNet_AI on X), have not been independently audited, and are not a guarantee or projection of future results. Product availability varies by jurisdiction.</p>
+  </div>
+</footer>
+</body>
+</html>
